@@ -1,5 +1,5 @@
 
-/* External CSS practical */
+/* External CSS Practical */
 
 /* Element selector */
 #external-demo p {
@@ -17,18 +17,18 @@
     border-radius: 10px;
 }
 
-/* ID selector */
+/* ID selector and specificity demonstration */
 #external-demo p {
     color: darkblue;
 }
 
-/* Hover effect */
+/* Hover pseudo-class */
 .external-demo-button:hover {
     background-color: darkblue;
     color: white;
 }
 
-/* Active effect */
+/* Active pseudo-class */
 .external-demo-button:active {
     transform: scale(0.95);
 }
@@ -47,7 +47,7 @@
     font-weight: bold;
 }
 
-/* Button styling */
+/* External CSS button */
 .external-demo-button {
     padding: 10px 18px;
     border: none;
@@ -57,4 +57,3 @@
     cursor: pointer;
     transition: 0.3s;
 }
-
