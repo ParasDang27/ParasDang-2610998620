@@ -1,8 +1,7 @@
-
 /* External CSS Practical */
 
 /* Element selector */
-#external-demo p {
+p {
     color: darkblue;
     font-size: 17px;
     font-weight: bold;
@@ -17,7 +16,16 @@
     border-radius: 10px;
 }
 
-/* ID selector and specificity demonstration */
+/* ID selector */
+#external-demo p {
+    color: darkblue;
+}
+
+/* Specificity demonstration */
+.external-css-demo p {
+    color: red;
+}
+
 #external-demo p {
     color: darkblue;
 }
