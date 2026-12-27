@@ -1,5 +1,10 @@
 /* External CSS Practical */
 
+/* Keep header paragraphs white over Bootstrap's reboot rule */
+header p {
+    color: white;
+}
+
 /* Scoped element styling (won't affect header/footer/other practicals) */
 .external-css-demo p {
     font-size: 17px;
@@ -50,12 +55,12 @@
 }
 
 /* Hover pseudo-class */
-.external-demo-button:hover {
+.external-css-button:hover {
     background-color: darkblue;
     color: white;
 }
 
 /* Active pseudo-class */
-.external-demo-button:active {
+.external-css-button:active {
     transform: scale(0.95);
 }
