@@ -1,1 +1,60 @@
 
+/* External CSS practical */
+
+/* Element selector */
+#external-demo p {
+    color: darkblue;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+/* Class selector */
+.external-css-demo {
+    background-color: #eaf3ff;
+    border: 2px solid steelblue;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+/* ID selector */
+#external-demo p {
+    color: darkblue;
+}
+
+/* Hover effect */
+.external-demo-button:hover {
+    background-color: darkblue;
+    color: white;
+}
+
+/* Active effect */
+.external-demo-button:active {
+    transform: scale(0.95);
+}
+
+/* Before pseudo-element */
+.external-css-demo::before {
+    content: "EXTERNAL CSS: ";
+    color: green;
+    font-weight: bold;
+}
+
+/* After pseudo-element */
+.external-css-demo::after {
+    content: " ✓";
+    color: green;
+    font-weight: bold;
+}
+
+/* Button styling */
+.external-demo-button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: steelblue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
