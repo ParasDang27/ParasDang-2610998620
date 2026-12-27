@@ -1,10 +1,10 @@
 /* External CSS Practical */
 
-/* Element selector */
-p {
-    color: darkblue;
+/* Scoped element styling (won't affect header/footer/other practicals) */
+.external-css-demo p {
     font-size: 17px;
     font-weight: bold;
+    margin: 6px 0;
 }
 
 /* Class selector */
@@ -16,18 +16,37 @@ p {
     border-radius: 10px;
 }
 
-/* ID selector */
-#external-demo p {
-    color: darkblue;
-}
-
-/* Specificity demonstration */
+/* Specificity demonstration: ID selector overrides class selector */
 .external-css-demo p {
     color: red;
 }
 
 #external-demo p {
     color: darkblue;
+}
+
+/* Before and After pseudo-elements */
+.external-css-demo::before {
+    content: "EXTERNAL CSS: ";
+    color: green;
+    font-weight: bold;
+}
+
+.external-css-demo::after {
+    content: " ✓";
+    color: green;
+    font-weight: bold;
+}
+
+/* External CSS button (base rule first) */
+.external-demo-button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: steelblue;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
 /* Hover pseudo-class */
@@ -39,29 +58,4 @@ p {
 /* Active pseudo-class */
 .external-demo-button:active {
     transform: scale(0.95);
-}
-
-/* Before pseudo-element */
-.external-css-demo::before {
-    content: "EXTERNAL CSS: ";
-    color: green;
-    font-weight: bold;
-}
-
-/* After pseudo-element */
-.external-css-demo::after {
-    content: " ✓";
-    color: green;
-    font-weight: bold;
-}
-
-/* External CSS button */
-.external-demo-button {
-    padding: 10px 18px;
-    border: none;
-    border-radius: 6px;
-    background-color: steelblue;
-    color: white;
-    cursor: pointer;
-    transition: 0.3s;
 }
